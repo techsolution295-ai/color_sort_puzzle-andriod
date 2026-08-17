@@ -1,0 +1,34 @@
+name: color_sort_puzzle
+description: Ball Sort – Color Puzzle
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.3.2
+  intl: ^0.20.2
+  just_audio: ^0.10.5
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/moonlight.mp3
+    - assets/audio/gymnopedie.mp3
+    - assets/audio/bach.mp3
+    - assets/audio/nocturne.mp3
+    - assets/audio/clair.mp3
+    - assets/audio/winter.mp3
+    - assets/images/app_icon.png
